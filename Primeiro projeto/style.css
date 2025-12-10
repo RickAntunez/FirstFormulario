@@ -1,0 +1,157 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #ffffff;
+    color: #798252;
+    font-family: "Merriweather", serif;
+    font-weight: 400;
+}
+
+header {
+    padding: 2rem;
+    background-color: #331F19;
+    text-align: center;
+}
+
+main {
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+section {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+h2 {
+    color: #331F19;
+    font-size: 1.2rem;
+}
+
+input[type="radio"], input[type="checkbox"]  {
+    accent-color: #CCD595;
+}
+
+input[type="text"], input[type="password"], input[type="email"], input[type="date"] {
+    width: 100%;
+    padding: 0.3rem;
+    border: 2px solid #CCD595;
+    outline: none;
+    border-radius: 5px;
+    background-color: transparent;
+}
+
+input::placeholder {
+    color: #CBBBA7;
+}
+
+select {
+    cursor: pointer;
+    background-color: #CCD595;
+    color: #331F19;
+    border-radius: 5px;
+    padding: 0.2rem;
+    border: none;
+    outline: none;
+}
+
+img {
+    width: 15rem;
+    right: 20rem;
+    border-radius: 5px;
+}
+
+figcaption {
+    color: #331919;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: #CCD595;
+    color: #331F19;
+    padding: 0.4rem;
+}
+
+td {
+    color: #331F19;
+    padding: 0.4rem;
+    text-align: center;
+}
+
+tfoot td {
+    background-color: #331F19;
+    color: #ffffff;
+}
+
+details {
+    background-color: #CCD595;
+    border-radius: 5px;
+    padding: 0.4rem;
+}
+summary {
+    color: #331F19;
+    margin: 0.1rem;
+    cursor: pointer;
+}
+
+ol {
+    margin-left: 1.6rem;
+}
+
+ol li {
+    padding: 0.2rem;
+}
+
+fieldset {
+    border: 2px solid #CCD595;
+    border-radius: 5px;
+    padding: 1rem;
+}
+legend {
+    color: #331F19;
+    padding: 0 0.5rem;
+}
+
+textarea {
+    background-color: transparent;
+    outline: none;
+    border-radius: 5px;
+    border: 2px solid #CCD595;
+}
+
+button {
+    background-color: #CCD595;
+    border: none;
+    padding: 0.3rem;
+    color: #331F19;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+footer {
+    background-color: #331F19;
+    padding: 1.5rem;
+    text-align: center;
+}
+
+.paragrafo-footer {
+    color: #ffffff;
+} 
+
+footer a {
+    text-decoration: none;
+    color: #CCD595;
+}
